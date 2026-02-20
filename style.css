@@ -1,0 +1,133 @@
+*{
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+body{
+  width: 90%;
+  height: 60vh;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container{
+  width:70%;
+  min-width: 400px;
+  background-color: rgb(238, 255, 249);
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 5px rgba(143, 143, 143, 0.185);
+}
+
+.input-container{
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 150px 70px;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+input{
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid rgb(231, 231, 231);
+  border-radius: 0.5rem;
+  outline: none;
+}
+
+input:focus{
+  outline: 1px solid aqua;
+}
+
+.addbtn{
+  padding: 0.5rem;
+  background-color: blue;
+  border: none;
+  border-radius: 0.5rem;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.todo-container{
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 120px 70px;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem ;
+}
+
+
+
+
+.deletebtn{
+  padding: 0.5rem;
+  background-color: red;
+  border: none;
+  border-radius: 0.5rem;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: center;
+  cursor: pointer;
+}
+
+@media (max-width:950px){
+  .input-container{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 120px;
+    gap: 1rem;
+  }
+
+  .todo-container{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 100px ;
+    gap: 0.5rem;
+    padding: 0.5rem;
+  }
+
+  input{
+    font-size: 0.85rem;
+  }
+
+  .container{
+    align-content: space-between;
+  }
+
+  .addbtn, .deletebtn{
+    grid-column-start: 2;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width:500px){
+  .input-container{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 120px;
+    gap: 1rem;
+  }
+
+  .todo-container{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 130px ;
+    gap: 0.5rem;
+    justify-content: space-between;
+  }
+  .task, .date{
+    padding: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+}
